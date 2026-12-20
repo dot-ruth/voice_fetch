@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<robot name="turtlebot3_burger_omx" xmlns:xacro="http://ros.org/wiki/xacro">
+  <xacro:arg name="use_sim" default="true"/>
+
+  <!-- Burger base, lidar, IMU, diff-drive -->
+  <xacro:include filename="/home/ruth/projects/voice_fetch/robot/urdf/burger.urdf.xacro"/>
+
+  <!-- OpenManipulator-X pieces from the installed package -->
+  <xacro:include filename="$(find open_manipulator_description)/gazebo/open_manipulator_x.gazebo.xacro"/>
+  <xacro:include filename="$(find open_manipulator_description)/urdf/open_manipulator_x/open_manipulator_x_arm.urdf.xacro"/>
+  <xacro:include filename="$(find open_manipulator_description)/ros2_control/open_manipulator_x_position.ros2_control.xacro"/>
+
+  <!-- Fixed mount on the rear of the top plate -->
+  <joint name="arm_mount_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="link1"/>
+    <origin xyz="-0.09 0 0.14" rpy="0 0 0"/>
+  </joint>
+
+  <xacro:open_manipulator_x prefix=""/>
+  <xacro:open_manipulator_x_gazebo prefix=""/>
+  <xacro:open_manipulator_x_system name="OpenManipulatorXSystem" prefix=""
+      use_sim="$(arg use_sim)" use_mock_hardware="false"
+      mock_sensor_commands="false" port_name="/dev/ttyUSB0"/>
+
+  <!-- gz_ros2_control for the arm joints only (wheels stay on the diff-drive plugin) -->
+  <gazebo>
+    <plugin filename="gz_ros2_control-system" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+      <parameters>/home/ruth/projects/voice_fetch/arm/config/controllers.yaml</parameters>
+    </plugin>
+  </gazebo>
+</robot>
