@@ -1,0 +1,27 @@
+[5.271s] Invoking command in '/home/ruth/projects/voice_fetch/object_perception': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ruth/projects/voice_fetch/build/object_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/object_perception build --build-base /home/ruth/projects/voice_fetch/build/object_perception/build install --record /home/ruth/projects/voice_fetch/build/object_perception/install.log --install-scripts $base/lib/object_perception --single-version-externally-managed install_data
+[7.308s] running egg_info
+[7.483s] writing ../build/object_perception/object_perception.egg-info/PKG-INFO
+[7.489s] writing dependency_links to ../build/object_perception/object_perception.egg-info/dependency_links.txt
+[7.491s] writing entry points to ../build/object_perception/object_perception.egg-info/entry_points.txt
+[7.492s] writing requirements to ../build/object_perception/object_perception.egg-info/requires.txt
+[7.492s] writing top-level names to ../build/object_perception/object_perception.egg-info/top_level.txt
+[7.842s] reading manifest file '../build/object_perception/object_perception.egg-info/SOURCES.txt'
+[7.842s] writing manifest file '../build/object_perception/object_perception.egg-info/SOURCES.txt'
+[7.842s] running build
+[7.844s] running build_py
+[7.844s] copying object_perception/__init__.py -> /home/ruth/projects/voice_fetch/build/object_perception/build/lib/object_perception
+[7.844s] copying object_perception/color_detector.py -> /home/ruth/projects/voice_fetch/build/object_perception/build/lib/object_perception
+[7.845s] running install
+[7.875s] running install_lib
+[8.046s] copying /home/ruth/projects/voice_fetch/build/object_perception/build/lib/object_perception/color_detector.py -> /home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages/object_perception
+[8.052s] byte-compiling /home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages/object_perception/color_detector.py to color_detector.cpython-314.pyc
+[8.059s] running install_data
+[8.060s] copying resource/object_perception -> /home/ruth/projects/voice_fetch/install/object_perception/share/ament_index/resource_index/packages
+[8.061s] copying package.xml -> /home/ruth/projects/voice_fetch/install/object_perception/share/object_perception
+[8.062s] running install_egg_info
+[8.216s] removing '/home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages/object_perception-0.0.1-py3.14.egg-info' (and everything under it)
+[8.220s] Copying ../build/object_perception/object_perception.egg-info to /home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages/object_perception-0.0.1-py3.14.egg-info
+[8.223s] running install_scripts
+[8.988s] Installing color_detector script to /home/ruth/projects/voice_fetch/install/object_perception/lib/object_perception
+[8.989s] writing list of installed files to '/home/ruth/projects/voice_fetch/build/object_perception/install.log'
+[9.224s] Invoked command in '/home/ruth/projects/voice_fetch/object_perception' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ruth/projects/voice_fetch/build/object_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/object_perception build --build-base /home/ruth/projects/voice_fetch/build/object_perception/build install --record /home/ruth/projects/voice_fetch/build/object_perception/install.log --install-scripts $base/lib/object_perception --single-version-externally-managed install_data

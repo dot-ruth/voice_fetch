@@ -74,5 +74,58 @@
         <collision name="c"><geometry><box><size>1.25 0.1 1</size></box></geometry></collision>
         <visual name="v"><geometry><box><size>1.25 0.1 1</size></box></geometry></visual></link>
     </model>
+  
+    <model name="table_kitchen"><static>true</static><pose>-2.0 1.8 0.10 0 0 0</pose>
+      <link name="l">
+        <collision name="c"><geometry><box><size>0.4 0.4 0.2</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.4 0.4 0.2</size></box></geometry>
+          <material><ambient>0.6 0.4 0.2 1</ambient><diffuse>0.6 0.4 0.2 1</diffuse></material></visual>
+      </link></model>
+    <model name="cup"><pose>-2.0 1.8 0.24500000000000002 0 0 0</pose>
+      <link name="l">
+        <inertial><mass>0.05</mass><inertia><ixx>1e-5</ixx><iyy>1e-5</iyy><izz>1e-5</izz></inertia></inertial>
+        <collision name="c"><geometry><cylinder><radius>0.03</radius><length>0.08</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.03</radius><length>0.08</length></cylinder></geometry>
+          <material><ambient>1 0 0 1</ambient><diffuse>1 0 0 1</diffuse></material></visual>
+      </link></model>
+    <model name="table_bedroom"><static>true</static><pose>2.0 1.8 0.10 0 0 0</pose>
+      <link name="l">
+        <collision name="c"><geometry><box><size>0.4 0.4 0.2</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.4 0.4 0.2</size></box></geometry>
+          <material><ambient>0.6 0.4 0.2 1</ambient><diffuse>0.6 0.4 0.2 1</diffuse></material></visual>
+      </link></model>
+    <model name="bottle"><pose>2.0 1.8 0.29500000000000004 0 0 0</pose>
+      <link name="l">
+        <inertial><mass>0.05</mass><inertia><ixx>1e-5</ixx><iyy>1e-5</iyy><izz>1e-5</izz></inertia></inertial>
+        <collision name="c"><geometry><cylinder><radius>0.03</radius><length>0.18</length></cylinder></geometry></collision>
+        <visual name="v"><geometry><cylinder><radius>0.03</radius><length>0.18</length></cylinder></geometry>
+          <material><ambient>0 1 0 1</ambient><diffuse>0 1 0 1</diffuse></material></visual>
+      </link></model>
+    <model name="table_dining"><static>true</static><pose>2.0 -1.8 0.10 0 0 0</pose>
+      <link name="l">
+        <collision name="c"><geometry><box><size>0.4 0.4 0.2</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.4 0.4 0.2</size></box></geometry>
+          <material><ambient>0.6 0.4 0.2 1</ambient><diffuse>0.6 0.4 0.2 1</diffuse></material></visual>
+      </link></model>
+    <model name="book"><pose>2.0 -1.8 0.22000000000000003 0 0 0</pose>
+      <link name="l">
+        <inertial><mass>0.05</mass><inertia><ixx>1e-5</ixx><iyy>1e-5</iyy><izz>1e-5</izz></inertia></inertial>
+        <collision name="c"><geometry><box><size>0.15 0.2 0.03</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.15 0.2 0.03</size></box></geometry>
+          <material><ambient>0 0 1 1</ambient><diffuse>0 0 1 1</diffuse></material></visual>
+      </link></model>
+    <model name="table_living"><static>true</static><pose>-2.5 -1.8 0.10 0 0 0</pose>
+      <link name="l">
+        <collision name="c"><geometry><box><size>0.4 0.4 0.2</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.4 0.4 0.2</size></box></geometry>
+          <material><ambient>0.6 0.4 0.2 1</ambient><diffuse>0.6 0.4 0.2 1</diffuse></material></visual>
+      </link></model>
+    <model name="box"><pose>-2.5 -1.8 0.24500000000000002 0 0 0</pose>
+      <link name="l">
+        <inertial><mass>0.05</mass><inertia><ixx>1e-5</ixx><iyy>1e-5</iyy><izz>1e-5</izz></inertia></inertial>
+        <collision name="c"><geometry><box><size>0.08 0.08 0.08</size></box></geometry></collision>
+        <visual name="v"><geometry><box><size>0.08 0.08 0.08</size></box></geometry>
+          <material><ambient>1 1 0 1</ambient><diffuse>1 1 0 1</diffuse></material></visual>
+      </link></model>
   </world>
 </sdf>

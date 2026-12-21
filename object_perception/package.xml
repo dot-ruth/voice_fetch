@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>object_perception</name>
+  <version>0.0.1</version>
+  <description>Colour-based object detection with depth for the fetch robot</description>
+  <maintainer email="ruthgetaneh5@gmail.com">dot-ruth</maintainer>
+  <license>MIT</license>
+
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>cv_bridge</depend>
+  <depend>tf2_ros</depend>
+  <depend>tf2_geometry_msgs</depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

@@ -1,0 +1,13 @@
+package.xml
+setup.cfg
+setup.py
+../build/object_perception/object_perception.egg-info/PKG-INFO
+../build/object_perception/object_perception.egg-info/SOURCES.txt
+../build/object_perception/object_perception.egg-info/dependency_links.txt
+../build/object_perception/object_perception.egg-info/entry_points.txt
+../build/object_perception/object_perception.egg-info/requires.txt
+../build/object_perception/object_perception.egg-info/top_level.txt
+../build/object_perception/object_perception.egg-info/zip-safe
+object_perception/__init__.py
+object_perception/color_detector.py
+resource/object_perception

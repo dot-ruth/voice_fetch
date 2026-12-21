@@ -1,0 +1,33 @@
+[5.988s] Invoking command in '/home/ruth/projects/voice_fetch/object_perception': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ruth/projects/voice_fetch/build/object_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/object_perception build --build-base /home/ruth/projects/voice_fetch/build/object_perception/build install --record /home/ruth/projects/voice_fetch/build/object_perception/install.log --install-scripts $base/lib/object_perception --single-version-externally-managed install_data
+[8.169s] running egg_info
+[8.324s] creating ../build/object_perception/object_perception.egg-info
+[8.325s] writing ../build/object_perception/object_perception.egg-info/PKG-INFO
+[8.328s] writing dependency_links to ../build/object_perception/object_perception.egg-info/dependency_links.txt
+[8.328s] writing entry points to ../build/object_perception/object_perception.egg-info/entry_points.txt
+[8.328s] writing requirements to ../build/object_perception/object_perception.egg-info/requires.txt
+[8.334s] writing top-level names to ../build/object_perception/object_perception.egg-info/top_level.txt
+[8.337s] writing manifest file '../build/object_perception/object_perception.egg-info/SOURCES.txt'
+[8.742s] reading manifest file '../build/object_perception/object_perception.egg-info/SOURCES.txt'
+[8.748s] writing manifest file '../build/object_perception/object_perception.egg-info/SOURCES.txt'
+[8.751s] running build
+[8.752s] running build_py
+[8.752s] creating /home/ruth/projects/voice_fetch/build/object_perception/build/lib/object_perception
+[8.753s] copying object_perception/__init__.py -> /home/ruth/projects/voice_fetch/build/object_perception/build/lib/object_perception
+[8.753s] copying object_perception/color_detector.py -> /home/ruth/projects/voice_fetch/build/object_perception/build/lib/object_perception
+[8.755s] running install
+[8.783s] running install_lib
+[8.958s] creating /home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages/object_perception
+[8.958s] copying /home/ruth/projects/voice_fetch/build/object_perception/build/lib/object_perception/__init__.py -> /home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages/object_perception
+[8.962s] copying /home/ruth/projects/voice_fetch/build/object_perception/build/lib/object_perception/color_detector.py -> /home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages/object_perception
+[8.962s] byte-compiling /home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages/object_perception/__init__.py to __init__.cpython-314.pyc
+[8.966s] byte-compiling /home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages/object_perception/color_detector.py to color_detector.cpython-314.pyc
+[8.969s] running install_data
+[8.971s] creating /home/ruth/projects/voice_fetch/install/object_perception/share/ament_index/resource_index/packages
+[8.972s] copying resource/object_perception -> /home/ruth/projects/voice_fetch/install/object_perception/share/ament_index/resource_index/packages
+[8.973s] copying package.xml -> /home/ruth/projects/voice_fetch/install/object_perception/share/object_perception
+[8.974s] running install_egg_info
+[9.162s] Copying ../build/object_perception/object_perception.egg-info to /home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages/object_perception-0.0.1-py3.14.egg-info
+[9.167s] running install_scripts
+[9.919s] Installing color_detector script to /home/ruth/projects/voice_fetch/install/object_perception/lib/object_perception
+[9.924s] writing list of installed files to '/home/ruth/projects/voice_fetch/build/object_perception/install.log'
+[10.164s] Invoked command in '/home/ruth/projects/voice_fetch/object_perception' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/ruth/projects/voice_fetch/build/object_perception/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/object_perception build --build-base /home/ruth/projects/voice_fetch/build/object_perception/build install --record /home/ruth/projects/voice_fetch/build/object_perception/install.log --install-scripts $base/lib/object_perception --single-version-externally-managed install_data

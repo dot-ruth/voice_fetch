@@ -36,7 +36,7 @@ def generate_launch_description():
                             "-x", "-1.5", "-y", "-1.5", "-z", "0.01"])
 
     bridge = Node(package="ros_gz_bridge", executable="parameter_bridge", output="screen",
-                  parameters=[{"config_file": os.path.join(pkg, "config", "bridge.yaml")}])
+                  parameters=[{"config_file": os.path.expanduser("~/projects/voice_fetch/config/bridge.yaml")}])
 
     def spawner(name):
         return Node(package="controller_manager", executable="spawner",

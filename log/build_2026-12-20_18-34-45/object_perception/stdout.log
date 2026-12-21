@@ -1,0 +1,31 @@
+running egg_info
+creating ../build/object_perception/object_perception.egg-info
+writing ../build/object_perception/object_perception.egg-info/PKG-INFO
+writing dependency_links to ../build/object_perception/object_perception.egg-info/dependency_links.txt
+writing entry points to ../build/object_perception/object_perception.egg-info/entry_points.txt
+writing requirements to ../build/object_perception/object_perception.egg-info/requires.txt
+writing top-level names to ../build/object_perception/object_perception.egg-info/top_level.txt
+writing manifest file '../build/object_perception/object_perception.egg-info/SOURCES.txt'
+reading manifest file '../build/object_perception/object_perception.egg-info/SOURCES.txt'
+writing manifest file '../build/object_perception/object_perception.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ruth/projects/voice_fetch/build/object_perception/build/lib/object_perception
+copying object_perception/__init__.py -> /home/ruth/projects/voice_fetch/build/object_perception/build/lib/object_perception
+copying object_perception/color_detector.py -> /home/ruth/projects/voice_fetch/build/object_perception/build/lib/object_perception
+running install
+running install_lib
+creating /home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages/object_perception
+copying /home/ruth/projects/voice_fetch/build/object_perception/build/lib/object_perception/__init__.py -> /home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages/object_perception
+copying /home/ruth/projects/voice_fetch/build/object_perception/build/lib/object_perception/color_detector.py -> /home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages/object_perception
+byte-compiling /home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages/object_perception/__init__.py to __init__.cpython-314.pyc
+byte-compiling /home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages/object_perception/color_detector.py to color_detector.cpython-314.pyc
+running install_data
+creating /home/ruth/projects/voice_fetch/install/object_perception/share/ament_index/resource_index/packages
+copying resource/object_perception -> /home/ruth/projects/voice_fetch/install/object_perception/share/ament_index/resource_index/packages
+copying package.xml -> /home/ruth/projects/voice_fetch/install/object_perception/share/object_perception
+running install_egg_info
+Copying ../build/object_perception/object_perception.egg-info to /home/ruth/projects/voice_fetch/install/object_perception/lib/python3.14/site-packages/object_perception-0.0.1-py3.14.egg-info
+running install_scripts
+Installing color_detector script to /home/ruth/projects/voice_fetch/install/object_perception/lib/object_perception
+writing list of installed files to '/home/ruth/projects/voice_fetch/build/object_perception/install.log'
